@@ -1,0 +1,45 @@
+# Node.js dependencies
+backend/node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+
+# Logs
+logs/
+*.log
+logs/*.log
+
+# Build artifacts
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE and editor settings
+.vscode/
+.idea/
+.DS_Store
+
+# Debug and crash reports
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# AWS credentials (if using AWS SDK)
+.aws/
+
+# Local testing files
+jest-cache/
+jest-output/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
